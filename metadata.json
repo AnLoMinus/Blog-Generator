@@ -1,0 +1,5 @@
+{
+  "name": "AnLoMinus Blog Generator",
+  "description": "A specialized tool for generating Jekyll-compatible blog posts for AnLoMinus's GitHub blog, featuring template selection, Hebrew date integration, and markdown export.",
+  "requestFramePermissions": []
+}
